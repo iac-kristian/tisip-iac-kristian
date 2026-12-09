@@ -49,7 +49,7 @@ module "network" {
   #   git::https://github.com/<org>/<repo>.git   repoet som klones
   #   //modules/network                          mappa i repoet
   #   ?ref=network-v1.2.0                        taggen
-  source = "git::https://github.com/iac-kristian/tisip-iac-kristian.git//modules/network?ref=network-v1.1.0"
+  source = "git::https://github.com/iac-kristian/tisip-iac-kristian.git//modules/network?ref=network-v1.3.0"
 
   name_prefix         = local.name_prefix
   location            = azurerm_resource_group.main.location
