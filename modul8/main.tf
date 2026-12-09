@@ -49,7 +49,8 @@ module "network" {
   #   git::https://github.com/<org>/<repo>.git   repoet som klones
   #   //modules/network                          mappa i repoet
   #   ?ref=network-v1.2.0                        taggen
-  source = "git::https://github.com/iac-kristian/tisip-iac-kristian.git//modules/network?ref=network-v1.3.2"
+  #checkov:skip=CKV_TF_1:Modulen bruker en versjonert Git-tag
+  source = "git::https://github.com/iac-kristian/tisip-iac-kristian.git//modules/network?ref=network-v1.4.2"
 
   name_prefix         = local.name_prefix
   location            = azurerm_resource_group.main.location
