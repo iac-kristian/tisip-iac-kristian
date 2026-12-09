@@ -1,4 +1,4 @@
-name: terraform-modul8
+name: terraform-modul7
 
 on:
   pull_request:
